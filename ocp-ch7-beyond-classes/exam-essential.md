@@ -1,0 +1,17 @@
+# Exam Essential
+
+**Be able to write code that creates, extends, and implements interfaces.** Interfaces are specialized abstract types that focus on abstract methods and constant variables. An interface&#x20;may extend any number of interfaces and, in doing so, inherits their abstract methods. An&#x20;interface cannot extend a class, nor can a class extend an interface. A class may implement&#x20;any number of interfaces.
+
+**Know which interface methods an interface method can reference.** Non-static&#x20;private, default, and abstract interface methods are associated with an instance&#x20;of an interface. Non-static private and default interface methods may reference&#x20;any method within the interface declaration. Alternatively, static interface methods are&#x20;associated with class membership and can only reference other static members. Finally,&#x20;private methods can only be referenced within the interface declaration.
+
+**Be able to create and use enum types.** An enum is a data structure that defines a list of&#x20;values. If the enum does not contain any other elements, the semicolon (;) after the values&#x20;is optional. An enum can be used in switch statements and contain instance variables,&#x20;constructors, and methods. Enum constructors are implicitly private. Enums can include&#x20;methods, both as members or within individual enum values. If the enum declares an&#x20;abstract method, each enum value must implement it.
+
+**Be able to recognize when sealed classes are being correctly used.** A sealed class is one&#x20;that defines a list of permitted subclasses that extend it. Be able to use the correct modifier&#x20;(final, sealed, or non-sealed) with sealed classes. Understand when the permits clause&#x20;may be excluded.
+
+**Identify properly encapsulated classes.** Instance variables in encapsulated classes are&#x20;private. All code that retrieves the value or updates it uses methods. Encapsulated classes&#x20;may include accessor (getter) or mutator (setter) methods, although this is not required.
+
+**Understand records and know which members the compiler is adding automatically.** Records are encapsulated and immutable types in which the compiler inserts a long&#x20;constructor, accessor methods, and useful implementations of equals(), hashCode(), and&#x20;toString(). Each of these elements may be overridden. Be able to recognize compact constructors and know that they are used only for validation and transformation of constructor&#x20;parameters, not for accessing fields. Recognize that when a record is declared with an instance member, it does not compile.
+
+**Be able to declare and use nested classes.** There are four types of nested types: inner&#x20;classes, static classes, local classes, and anonymous classes. Instantiating an inner class&#x20;requires an instance of the outer class. On the other hand, static nested classes can be created without a reference to the outer class. Local and anonymous classes cannot be declared&#x20;with an access modifier. Anonymous classes are limited to extending a single class or implementing one interface.
+
+**Understand polymorphism.** An object may take on a variety of forms, referred to as polymorphism. The object is viewed as existing in memory in one concrete form but is accessible&#x20;in many forms through reference variables. Changing the reference type of an object may&#x20;grant access to new members, but the members always exist in memory.
